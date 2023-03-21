@@ -23,6 +23,10 @@ server.listen(port, hostname, () => {
 });
 ```
 
+### Visit web server
+
+http://localhost:3000
+
 ### Install express
 
 https://expressjs.com/en/starter/installing.html
