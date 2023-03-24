@@ -45,6 +45,8 @@ https://expressjs.com/en/starter/installing.html
 
 https://dev.to/yogesnsamy/how-to-add-custom-css-javascript-files-to-an-expressjs-app-48cp
 
+https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
+
 ***
 
 ### Adding CSS to EJS
