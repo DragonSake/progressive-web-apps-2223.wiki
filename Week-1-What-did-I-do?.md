@@ -41,6 +41,16 @@ https://expressjs.com/en/starter/installing.html
 
 # Dinsdag 21 maart 2023
 
+### Fetch
+
+https://www.npmjs.com/package/node-fetch
+
+```JS
+import fetch from 'node-fetch';
+```
+
+***
+
 ### Create partials
 
 https://dev.to/yogesnsamy/how-to-add-custom-css-javascript-files-to-an-expressjs-app-48cp
