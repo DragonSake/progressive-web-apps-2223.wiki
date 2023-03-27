@@ -47,6 +47,29 @@ https://dev.to/yogesnsamy/how-to-add-custom-css-javascript-files-to-an-expressjs
 
 https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
 
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Single Page App</title>
+  <link rel="stylesheet" href="./style/style.css">
+</head>
+
+<body>
+```
+
+```HTML
+<footer>
+    <p>© 2023 Tingting Li</p>
+  </footer>
+  </body>
+  
+  </html>
+```
+
 ***
 
 ### Adding CSS to EJS
