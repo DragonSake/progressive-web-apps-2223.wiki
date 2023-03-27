@@ -85,3 +85,7 @@ https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your
 ### Adding CSS to EJS
 
 https://stackoverflow.com/questions/18629327/adding-css-file-to-ejs
+
+```JS
+app.use( express.static( "public" ) );
+```
