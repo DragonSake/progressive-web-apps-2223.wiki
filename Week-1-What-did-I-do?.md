@@ -89,3 +89,21 @@ https://stackoverflow.com/questions/18629327/adding-css-file-to-ejs
 ```JS
 app.use( express.static( "public" ) );
 ```
+
+### Routes
+
+https://stackoverflow.com/questions/15350025/express-js-single-routing-handler-for-multiple-routes-in-a-single-line
+
+```JS
+app.get('/', async function(req, res) {
+  res.render('index', {data});
+});
+
+app.get('/1', async function(req, res) {
+  res.render('next', {data});
+});
+
+app.get('/random', async function(req, res) {
+  res.render('random', {data});
+});
+```
