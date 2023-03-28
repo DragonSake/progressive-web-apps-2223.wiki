@@ -43,6 +43,8 @@ function filterData(data) {
 
 ### Every author that has null, change it to 'Onbekend' (with help of Jeffrey)
 
+I found out that you can use an if else in EJS.
+
 https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-with-ejs-templates-in-jmvc
 
 ```EJS
