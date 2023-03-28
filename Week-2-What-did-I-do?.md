@@ -25,4 +25,20 @@ if ('serviceWorker' in navigator) {
 }
 ```
 
+***
+
 # Dinsdag 28 maart 2023
+
+### Filtering of the array
+
+It deletes every quote that has more than 99 characters and makes a new array of it.
+
+```JS
+function filterData(data) {
+  const filtered = data.filter(quote => quote.text.length < 100);
+  let counter = Math.floor(Math.random() * filtered.length);
+  return filtered[counter];
+}
+```
+
+### Alle auteure
