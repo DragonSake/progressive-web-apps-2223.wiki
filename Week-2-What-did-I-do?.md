@@ -41,6 +41,8 @@ function filterData(data) {
 }
 ```
 
+***
+
 ### Every author that has null, change it to 'Onbekend' (with help of Jeffrey)
 
 I found out that you can use an if else in EJS.
