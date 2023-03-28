@@ -29,7 +29,7 @@ if ('serviceWorker' in navigator) {
 
 # Dinsdag 28 maart 2023
 
-### Filtering of the array
+### Filtering of the array (with help of Janno)
 
 It deletes every quote that has more than 99 characters and makes a new array of it.
 
@@ -41,4 +41,14 @@ function filterData(data) {
 }
 ```
 
-### Alle auteure
+### Every author that has null, change it to 'Onbekend' (with help of Jeffrey)
+
+https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-with-ejs-templates-in-jmvc
+
+```EJS
+<figcaption>~ <% if(result.author){  %>
+        <%= result.author %>
+        <% }else{ %>
+          Onbekend
+        <% } %></figcaption>
+```
