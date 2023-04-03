@@ -139,3 +139,15 @@ https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-wit
         </li>
       </ul>
 ```
+
+***
+
+### Manifest
+
+```JSON
+{
+  "name": "Single Page App",
+  "short_name": "SPA",
+  "start_url": "/"
+}
+```
