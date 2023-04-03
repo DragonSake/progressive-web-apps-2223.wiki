@@ -11,6 +11,30 @@ app.get('/random', async function(req, res) {
 
 ### Service Worker
 
+https://web.dev/learn/pwa/service-workers/
+
+https://www.youtube.com/watch?v=6s697AJdlB8
+
+```JS
+self.addEventListener('install', function(event) { 
+    console.log('Service worker installing...');
+    event.waitUntil(
+        caches.open('cash').then(function(cache) {
+            return cache.addAll([
+                '/',
+                '/style/style.css',
+                '/scripts/main.js',
+            ]);
+        })
+    );
+});
+
+self.addEventListener('activate', function(event) {
+    console.log('Service worker activating...');
+
+});
+```
+
 ```JS
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function() {
@@ -55,4 +79,63 @@ https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-wit
         <% }else{ %>
           Onbekend
         <% } %></figcaption>
+```
+
+***
+
+### 10 quotes
+
+```HTML
+<ul>
+        <li><h2>
+          <%= data[1].text %>
+        </h2>
+        <p>~ <%= data[1].author %></p>
+        </li>
+        <li><h2>
+          <%= data[2].text %>
+        </h2>
+        <p>~ <%= data[2].author %></p>
+        </li>
+        <li><h2>
+          <%= data[3].text %>
+        </h2>
+        <p>~ <%= data[3].author %></p>
+        </li>
+        <li><h2>
+          <%= data[4].text %>
+        </h2>
+        <p>~ <%= data[4].author %></p>
+        </li>
+        <li><h2>
+          <%= data[5].text %>
+        </h2>
+        <p>~ <%= data[5].author %></p>
+        </li>
+        <li><h2>
+          <%= data[6].text %>
+        </h2>
+        <p>~ <%= data[6].author %></p>
+        </li>
+        <li><h2>
+          <%= data[7].text %>
+        </h2>
+        <p>~ <%= data[7].author %></p>
+        </li>
+        <li><h2>
+          <%= data[8].text %>
+        </h2>
+        <p>~ <%= data[8].author %></p>
+        </li>
+        <li><h2>
+          <%= data[9].text %>
+        </h2>
+        <p>~ <%= data[9].author %></p>
+        </li>
+        <li><h2>
+          <%= data[10].text %>
+        </h2>
+        <p>~ <%= data[10].author %></p>
+        </li>
+      </ul>
 ```
