@@ -148,6 +148,33 @@ https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-wit
 {
   "name": "Single Page App",
   "short_name": "SPA",
-  "start_url": "/"
+  "start_url": "/",
+  "display" : "standalone",
+  "theme_color" : "#ffed00",
+  "background_color" : "#ffffff",
+
+  "icons": [
+  {
+    "src": "/images/icon-192x192.png",
+    "type": "image/png",
+    "sizes": "192x192"
+  },
+  {
+    "src": "/images/icon-256x256.png",
+    "type": "image/png",
+    "sizes": "256x256"
+  },
+  {
+    "src": "/images/icon-384x384.png",
+    "type": "image/png",
+    "sizes": "384x384"
+  }
+  ,
+  {
+    "src": "/images/icon-512x512.png",
+    "type": "image/png",
+    "sizes": "512x512"
+  }
+]
 }
 ```
