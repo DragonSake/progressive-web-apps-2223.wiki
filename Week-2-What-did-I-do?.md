@@ -144,6 +144,12 @@ https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-wit
 
 ### Manifest
 
+https://app-manifest.firebaseapp.com/
+
+https://www.simicart.com/manifest-generator.html/
+
+https://manifest-gen.netlify.app/
+
 ```JSON
 {
   "name": "Single Page App",
