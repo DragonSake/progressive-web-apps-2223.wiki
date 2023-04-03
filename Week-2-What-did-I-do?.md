@@ -23,7 +23,7 @@ self.addEventListener('install', function(event) {
             return cache.addAll([
                 '/',
                 '/style/style.css',
-                '/scripts/main.js',
+                '/scripts/main.js'
             ]);
         })
     );
