@@ -149,6 +149,9 @@ Makes a list of quotes in the array, starting with the second quote
 
 ### Manifest
 
+
+A manifest provides information to a web browser or a web app about the application's metadata. It is used to define the web's appearance when it is downloaded as a standalone app.
+
 https://app-manifest.firebaseapp.com/
 
 https://www.simicart.com/manifest-generator.html/
