@@ -18,6 +18,14 @@ https://www.w3schools.com/howto/howto_html_favicon.asp#:~:text=A%20favicon%20is%
 
 ### Server worker changes
 
+If you are offline, check if there is a cache saved else show the offline page.
+
+When you are going from offline to online on the random page, then reload the quotes.
+
+![offline](https://user-images.githubusercontent.com/40611000/230223696-6ec62b78-0699-4a20-aa22-3ac389cddabb.PNG)
+
+https://developer.chrome.com/docs/workbox/caching-strategies-overview/
+
 ```JS
 const CACHE_NAME = 'cash';
 
