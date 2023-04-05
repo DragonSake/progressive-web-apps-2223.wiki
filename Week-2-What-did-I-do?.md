@@ -88,6 +88,8 @@ https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-wit
 
 ### 10 quotes
 
+Makes a list of quotes in the array, starting with the second quote
+
 ```HTML
 <ul>
         <li><h2>
