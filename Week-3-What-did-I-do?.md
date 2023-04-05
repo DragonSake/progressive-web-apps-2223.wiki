@@ -12,11 +12,15 @@ https://www.w3schools.com/howto/howto_html_favicon.asp#:~:text=A%20favicon%20is%
 <link rel="icon" type="image/png" href="/images/q.png">
 ```
 
+***
+
 ### Downloadable
 
 ![dl](https://user-images.githubusercontent.com/40611000/230221710-1a37aaeb-2c7d-43f8-857e-e615b3da6325.PNG)
 
-### Server worker changes
+***
+
+### Server worker changes (with help of Jeffrey)
 
 If you are offline, check if there is a cache saved else show the offline page.
 
@@ -94,3 +98,15 @@ self.addEventListener("fetch", (event) => {
   );
 });
 ```
+
+***
+
+### Activity diagram
+
+***
+
+### Minify
+
+***
+
+### Server online
