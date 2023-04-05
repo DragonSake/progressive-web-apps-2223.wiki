@@ -2,6 +2,8 @@
 
 ### Random quote
 
+Give the quotes in the array a number and give counter a random number
+
 ```JS
 app.get('/random', async function(req, res) {
   const counter = Math.floor(Math.random() * data.length);
@@ -14,6 +16,8 @@ app.get('/random', async function(req, res) {
 https://web.dev/learn/pwa/service-workers/
 
 https://www.youtube.com/watch?v=6s697AJdlB8
+
+Save the style.css and main.js in the cache
 
 ```JS
 self.addEventListener('install', function(event) { 
@@ -31,7 +35,6 @@ self.addEventListener('install', function(event) {
 
 self.addEventListener('activate', function(event) {
     console.log('Service worker activating...');
-
 });
 ```
 
