@@ -105,7 +105,40 @@ self.addEventListener("fetch", (event) => {
 
 ***
 
-### Minify
+### Minify using gulp
+
+https://gulpjs.com/docs/en/getting-started/quick-start/
+
+```JS
+import gulp from 'gulp';
+import { uglify } from 'gulp-uglify';
+import { rename } from 'gulp-rename';
+import { cssnano } from 'gulp-cssnano';
+
+gulp.task('minify-js', function() {
+    return gulp.src('src/*.js')
+      .pipe(uglify())
+      .pipe(rename({ suffix: '.min' }))
+      .pipe(gulp.dest('dist'));
+  });
+
+gulp.task('minify-css', function() {
+  return gulp.src('src/*.css')
+    .pipe(cssnano())
+    .pipe(rename({ suffix: '.min' }))
+    .pipe(gulp.dest('dist'));
+});
+
+gulp.task('default', gulp.series('minify-js', 'minify-css'));
+```
+
+Before
+
+![before](https://user-images.githubusercontent.com/40611000/230232485-d9f953e6-352e-477b-90d6-c013a32dcffb.PNG)
+
+After
+
+![after](https://user-images.githubusercontent.com/40611000/230232511-a8eb5a05-9359-45f9-87ea-09abc03eac3d.PNG)
 
 ***
 
