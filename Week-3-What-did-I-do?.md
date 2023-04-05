@@ -26,6 +26,10 @@ When you are going from offline to online on the random page, then reload the qu
 
 https://developer.chrome.com/docs/workbox/caching-strategies-overview/
 
+https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Offline_Service_workers#lifecycle_of_a_service_worker
+
+https://stackoverflow.com/questions/64483524/service-worker-not-returning-custom-offline-page-it-is-instead-returning-the-def
+
 ```JS
 const CACHE_NAME = 'cash';
 
@@ -89,6 +93,4 @@ self.addEventListener("fetch", (event) => {
     })
   );
 });
-
-
 ```
