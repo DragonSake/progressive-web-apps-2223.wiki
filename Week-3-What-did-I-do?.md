@@ -103,7 +103,7 @@ self.addEventListener("fetch", (event) => {
 
 ### Activity diagram
 
-![AD](https://user-images.githubusercontent.com/40611000/230353110-99d02606-7c28-4e3b-80f3-d6cd51bccf6f.jpg)
+![AD](https://user-images.githubusercontent.com/40611000/230353669-0726e5f6-dc12-4b64-9ae8-aaea39690bff.jpg)
 
 ***
 
