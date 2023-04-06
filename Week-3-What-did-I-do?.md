@@ -103,6 +103,8 @@ self.addEventListener("fetch", (event) => {
 
 ### Activity diagram
 
+![AD](https://user-images.githubusercontent.com/40611000/230346226-2250df09-666d-46f2-a762-50bc2879b043.png)
+
 ***
 
 ### Minify using gulp
@@ -111,25 +113,30 @@ https://gulpjs.com/docs/en/getting-started/quick-start/
 
 ```JS
 import gulp from 'gulp';
-import { uglify } from 'gulp-uglify';
-import { rename } from 'gulp-rename';
-import { cssnano } from 'gulp-cssnano';
+import concat from 'gulp-concat';
+import minify from 'gulp-minify';
+import cleanCss from 'gulp-clean-css';
+import minifyejs from 'gulp-minify-ejs';
 
-gulp.task('minify-js', function() {
-    return gulp.src('src/*.js')
-      .pipe(uglify())
-      .pipe(rename({ suffix: '.min' }))
-      .pipe(gulp.dest('dist'));
-  });
-
-gulp.task('minify-css', function() {
-  return gulp.src('src/*.css')
-    .pipe(cssnano())
-    .pipe(rename({ suffix: '.min' }))
-    .pipe(gulp.dest('dist'));
+gulp.task('pack-js', function () {    
+    return gulp.src(['public/scripts/*.js'])
+        .pipe(concat('main.js'))
+        .pipe(minify({
+            ext:{
+                min:'.js'
+            },
+            noSource: true
+        }))
+        .pipe(gulp.dest('public/build/js'));
 });
-
-gulp.task('default', gulp.series('minify-js', 'minify-css'));
+ 
+gulp.task('pack-css', function () {    
+    return gulp.src(['public/style/*.css'])
+        .pipe(concat('style.css'))
+        .pipe(cleanCss())
+        .pipe(gulp.dest('public/build/css'));
+});
+gulp.task('default', gulp.series('pack-js', 'pack-css'));
 ```
 
 Before
@@ -138,10 +145,10 @@ Before
 
 After
 
-![after](https://user-images.githubusercontent.com/40611000/230232511-a8eb5a05-9359-45f9-87ea-09abc03eac3d.PNG)
+![after](https://user-images.githubusercontent.com/40611000/230342722-d6168931-82df-40c8-8808-3e6c9c4c175b.PNG)
 
 ***
 
 ### Server online
 
-https://progressive-web-apps-2223-uzxj.onrender.com
+https://pwa.dragonsake.repl.co/
